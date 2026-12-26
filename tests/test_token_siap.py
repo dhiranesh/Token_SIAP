@@ -53,7 +53,7 @@ def mini_model(tmp_path: Path) -> tuple[Path, Path]:
 
 
 def test_version_and_backend() -> None:
-    assert __version__ == "0.1.0"
+    assert __version__ == "0.1.1"
     with Tokenizer() as tok:
         assert isinstance(tok.simd_backend, str)
         assert tok.simd_backend != ""

@@ -3,4 +3,4 @@
 from ._binding import Tokenizer
 
 __all__ = ["Tokenizer", "__version__"]
-__version__ = "0.1.0"
+__version__ = "0.1.1"
