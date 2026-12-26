@@ -1,0 +1,4 @@
+include LICENSE README.md CMakeLists.txt pyproject.toml setup.py
+recursive-include include *.h
+recursive-include src arena.cpp flat_vocab.cpp bpe_engine.cpp pre_tokenizer.cpp tokenizer_v2.cpp simd_dispatch.cpp simd_scalar.cpp simd_avx2.cpp c_api.cpp
+recursive-include token_siap *.py

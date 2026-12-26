@@ -42,3 +42,14 @@ Thumbs.db
 
 # Runtime cache
 hf_cache.json
+
+# Python packaging artifacts
+dist/
+*.egg-info/
+__pycache__/
+*.pyc
+.pytest_cache/
+token_siap/*.dll
+token_siap/*.so
+token_siap/*.dylib
+
