@@ -1,0 +1,11 @@
+services:
+  token-siap:
+    image: ${IMAGE_NAME:-ghcr.io/dhiranesh/token_siap}:${IMAGE_TAG:-0.1.0}
+    platform: linux/amd64
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      # Mount Qwen3_0.6B containing vocab.json and merges.txt (read-only)
+      - ${MODEL_DIR:-../Qwen3_0.6B}:/app/Qwen3_0.6B:ro
+    restart: "no"

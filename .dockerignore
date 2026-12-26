@@ -1,0 +1,53 @@
+# Git & CI
+.git
+.gitignore
+.github
+
+# Local build artifacts
+build/
+cmake-build-*/
+*.o
+*.obj
+*.exe
+*.bin
+*.a
+*.so
+
+# Docs & reports (not needed to compile)
+*.md
+LICENSE
+
+# Python scripts, tests, and validation tooling not built by CMake
+*.py
+bench_runner.cpp
+concurrent_test.cpp
+saturation_test.cpp
+validate_binary.cpp
+debug_*.cpp
+_debug_*
+test_*.cpp
+_test_*
+hf_cache.json
+
+# Deprecated / scratch variants
+src/pre_tokenizer_fixed*.cpp
+src/pre_tokenizer_orig.cpp
+src/pre_tokenizer_minfix.cpp
+src/pre_tokenizer_final.cpp
+src/tokenizer_v2_fixed*.cpp
+src/tokenizer_v2_guarded.cpp
+
+# Logs & temp
+err*.txt
+out*.txt
+link_*.txt
+build_*.txt
+
+# IDE & OS
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
